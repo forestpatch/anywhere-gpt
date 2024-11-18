@@ -1,0 +1,9 @@
+# Generated locally and may contain API credentials.
+settings.ini
+
+# AutoHotkey build output.
+*.exe
+
+# Windows-generated files.
+Thumbs.db
+Desktop.ini
